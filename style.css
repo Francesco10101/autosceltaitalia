@@ -1,1 +1,40 @@
-*{box-sizing:border-box}body{margin:0;font:17px/1.6 Arial,sans-serif;color:#17212b;background:#f5f7fa}header{display:flex;justify-content:space-between;align-items:center;padding:20px max(6%,calc((100% - 1100px)/2));background:#10263d;color:white}a{color:#0875bd}.brand{font-size:22px;font-weight:bold;color:white;text-decoration:none}nav a{color:white;margin-left:20px;text-decoration:none}.hero{padding:80px 8%;background:#163b5c;color:white}.hero h1{font-size:clamp(34px,6vw,58px);max-width:760px;line-height:1.08}.hero p{max-width:650px}.eyebrow{letter-spacing:2px;font-size:13px}.button{display:inline-block;background:#ffca52;color:#17212b;padding:12px 20px;border-radius:6px;text-decoration:none;font-weight:bold;margin-top:12px}main{max-width:1100px;margin:auto;padding:35px 22px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}article{background:white;padding:22px;border-radius:10px;box-shadow:0 3px 14px #0000000c}footer{text-align:center;padding:30px;background:#10263d;color:white}footer a{color:#ffca52}h1,h2,h3{line-height:1.2}
+:root{color-scheme:light;--navy:#10263d;--blue:#174b70;--gold:#ffd166;--ink:#172533;--muted:#586777;--paper:#f4f7fa;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 Arial,Helvetica,sans-serif}
+a{color:#075e96}
+a:focus-visible{outline:3px solid #e6a900;outline-offset:3px}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px max(5%,calc((100% - 1120px)/2));background:var(--navy);color:var(--white)}
+.brand{font-size:22px;font-weight:800;color:var(--white);text-decoration:none;white-space:nowrap}
+.site-header nav,.site-footer nav{display:flex;gap:22px;flex-wrap:wrap}
+.site-header nav a{color:var(--white);text-decoration:none;font-weight:600}
+.site-header nav a:hover,.site-footer a:hover{text-decoration:underline}
+main{max-width:1120px;margin:0 auto;padding:0 24px 54px}
+.hero{margin:0 calc((1120px - min(100vw - 48px,1120px))/2);padding:76px max(7%,calc((100% - 1000px)/2));background:linear-gradient(125deg,#10263d,#205779);color:var(--white)}
+.hero h1{max-width:780px;margin:12px 0 18px;font-size:clamp(36px,6vw,62px);line-height:1.08;letter-spacing:-1.5px}
+.hero>p:not(.eyebrow){max-width:670px;color:#e5edf4;font-size:19px}
+.eyebrow{margin:0;color:#a6c8df;font-size:12px;font-weight:800;letter-spacing:2px}
+.button{display:inline-block;margin-top:16px;padding:12px 20px;border-radius:6px;background:var(--gold);color:#182432;font-weight:800;text-decoration:none}
+.button:hover{background:#ffe09a}
+.intro{max-width:790px;margin:58px auto 50px;text-align:center}
+.intro .eyebrow,.section-heading .eyebrow{color:#54758e}
+h1,h2,h3{line-height:1.2}
+.intro h2,.section-heading h2{margin:9px 0 12px;font-size:clamp(27px,4vw,38px)}
+.intro p:last-child{color:var(--muted)}
+.guide-section{padding:10px 0 36px}
+.section-heading{margin-bottom:22px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.guide-card{display:flex;flex-direction:column;align-items:flex-start;min-height:255px;padding:25px;background:var(--white);border:1px solid #e3eaf0;border-radius:12px;box-shadow:0 8px 24px #10263d0a}
+.card-tag{padding:5px 9px;border-radius:4px;background:#eaf2f7;color:#285675;font-size:11px;font-weight:800;letter-spacing:1px}
+.guide-card h3{margin:18px 0 8px;font-size:22px}
+.guide-card p{margin:0 0 20px;color:var(--muted)}
+.guide-card a{margin-top:auto;font-weight:700;text-decoration:none}
+.guide-card a:hover{text-decoration:underline}
+.notice{margin:20px 0 0;padding:24px 28px;border-left:4px solid #d6a52c;border-radius:8px;background:#fff9e9}
+.notice h2{margin:0 0 8px;font-size:21px}
+.notice p{margin:0;color:#4e5862}
+.site-footer{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:25px max(5%,calc((100% - 1120px)/2));background:var(--navy);color:var(--white)}
+.site-footer p{margin:0}
+.site-footer a{color:#ffe09a;text-decoration:none}
+@media(max-width:760px){.site-header{align-items:flex-start;flex-direction:column}.site-header nav{gap:16px}.hero{margin:0 -24px;padding:58px 28px}.cards{grid-template-columns:1fr}.guide-card{min-height:0}.site-footer{align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
