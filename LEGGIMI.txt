@@ -1,0 +1,5 @@
+AUTOSCELTA ITALIA - FILE INIZIALI
+Carica il contenuto di questa cartella nel repository GitHub, mantenendo la cartella articoli.
+Il file index.html deve rimanere nella radice del repository.
+Prima di attivare monetizzazione, link affiliati, statistiche o moduli, completa privacy.html e contatti.html.
+Questo pacchetto non contiene link affiliati e non garantisce ricavi.
