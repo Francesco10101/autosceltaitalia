@@ -221,6 +221,11 @@ alter table public.auctions enable row level security;
 alter table public.bids enable row level security;
 alter table public.watchlist enable row level security;
 
+grant select, update on public.profiles to authenticated;
+grant select on public.auctions to anon, authenticated;
+grant select on public.bids to authenticated;
+grant select, insert, delete on public.watchlist to authenticated;
+
 drop policy if exists "profile_select_own" on public.profiles;
 create policy "profile_select_own" on public.profiles
   for select to authenticated using (id = (select auth.uid()));
@@ -247,6 +252,7 @@ create policy "watchlist_manage_own" on public.watchlist
 
 revoke all on public.bids from anon, authenticated;
 grant select on public.bids to authenticated;
+revoke all on function public.place_bid(uuid,numeric) from public, anon;
 grant execute on function public.place_bid(uuid,numeric) to authenticated;
 revoke all on function public.process_auction_clock() from public, anon, authenticated;
 grant execute on function public.process_auction_clock() to service_role;
